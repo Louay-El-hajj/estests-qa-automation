@@ -1,0 +1,27 @@
+{
+  "name": "estests-qa-automation",
+  "version": "1.0.0",
+  "description": "Playwright QA automation tests for EST student registration and login flows.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:registration": "playwright test tests/student-registration.spec.js --project=chromium",
+    "test:login": "playwright test tests/student-login.spec.js --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "qa",
+    "automation",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "dotenv": "^17.4.2"
+  }
+}
